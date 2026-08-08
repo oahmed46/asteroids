@@ -11,3 +11,4 @@ wheels/
 
 # Logging Code
 game_state.jsonl
+game_events.jsonl
